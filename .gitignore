@@ -1,0 +1,21 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+
+## Allure (will be generated during exercise)
+allure-results/
+allure-report/
+allure-*-report/
+
+## Test results
+TestResults/
+*.trx
+
+## IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.vs/
